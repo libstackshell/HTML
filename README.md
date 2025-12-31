@@ -1,5 +1,5 @@
 # HTML
-HTML DOM functions
+HTML DOM functions using [HtmlAgilityPack](https://html-agility-pack.net/)
 
 ```Javascript
 function main() {
